@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A7 Trade + Logistics - Werde Paketbote</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            height: 80px;
+            width: auto;
+        }
+
+        .hero {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            color: #34495e;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: #7f8c8d;
+            margin-bottom: 3rem;
+        }
+
+        .content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h2 {
+            color: #5d6d7e;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .card p {
+            color: #5d6d7e;
+            font-size: 1.1rem;
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .benefit-item {
+            background: #ecf0f1;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .benefit-item h3 {
+            color: #34495e;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 3rem auto;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #34495e;
+            font-weight: 600;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #bdc3c7;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #5d6d7e;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            width: 100%;
+            font-weight: 600;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #7f8c8d;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="A7 logo.jpg" alt="A7 Trade + Logistics Logo" class="logo" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 340 340%22%3E%3Ccircle cx=%22170%22 cy=%22170%22 r=%22160%22 fill=%22none%22 stroke=%22%235d6d7e%22 stroke-width=%224%22/%3E%3Cpath id=%22topCurve%22 d=%22M 50,170 A 120,120 0 0,1 290,170%22 fill=%22none%22/%3E%3Ctext font-family=%22Arial%22 font-size=%2222%22 fill=%22%235d6d7e%22 font-weight=%22600%22 letter-spacing=%223%22%3E%3CtextPath href=%22%23topCurve%22 startOffset=%2250%25%22 text-anchor=%22middle%22%3ETRADE + LOGISTICS%3C/textPath%3E%3C/text%3E%3Cpath d=%22M 100,100 L 100,200 L 170,150 Z%22 fill=%22%236b7c8d%22/%3E%3Cpath d=%22M 240,100 L 240,200 L 170,150 Z%22 fill=%22%238a9aa8%22/%3E%3Cline x1=%22170%22 y1=%2285%22 x2=%22170%22 y2=%22150%22 stroke=%22white%22 stroke-width=%223%22/%3E%3Ctext x=%22170%22 y=%22260%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2270%22 font-weight=%22bold%22 fill=%22%235d6d7e%22 letter-spacing=%2210%22%3EA7%3C/text%3E%3Cpath d=%22M 60,290 Q 170,280 280,290%22 fill=%22none%22 stroke=%22%235d6d7e%22 stroke-width=%223%22/%3E%3C/svg%3E'">
+    </header>
+
+    <div class="hero">
+        <h1>Werde Teil unseres Teams!</h1>
+        <p class="subtitle">A7 Trade + Logistics – Dein zuverlässiger Partner in der Paketzustellung</p>
+    </div>
+
+    <div class="content">
+        <div class="card">
+            <h2>Was wir machen</h2>
+            <p>A7 Trade + Logistics ist ein modernes Paketdienstleistungsunternehmen, das sich auf schnelle und zuverlässige Zustellung spezialisiert hat. Wir verbinden Unternehmen und Kunden durch effiziente Logistiklösungen und suchen motivierte Paketboten, die unser Team verstärken möchten.</p>
+        </div>
+
+        <div class="contact-form">
+            <h2 style="text-align: center; margin-bottom: 1.5rem; color: #34495e;">Kontaktiere uns</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-Mail *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefon</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="message">Nachricht *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit">Nachricht senden</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 A7 Trade + Logistics. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+            
+            const subject = encodeURIComponent('Kontaktanfrage von ' + name);
+            const body = encodeURIComponent(
+                'Name: ' + name + '\n' +
+                'E-Mail: ' + email + '\n' +
+                'Telefon: ' + phone + '\n\n' +
+                'Nachricht:\n' + message
+            );
+            
+            window.location.href = 'mailto:Taras.kurkin229@gmail.com?subject=' + subject + '&body=' + body;
+        });
+    </script>
+</body>
+</html>
